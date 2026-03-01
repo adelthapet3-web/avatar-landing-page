@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(to right ,#01022de5 30%, #00000088 ),
+    url("avatar.jpg") no-repeat center center/cover;
+    height: 100vh;
+}
+body:hover{
+    background-image: linear-gradient(to right ,#01022de5 30%, transparent ) ,
+url(avatar.jpg)
+;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo{
+    color: white;
+    font-size: 28px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+header ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+header ul a{
+    color: white;
+    text-decoration: none;
+}
+
+header ul a:hover{
+    color: #00bfff;
+    transition: .5s ease-in-out;
+}
+
+/* ================= FORM ================= */
+
+.user{
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    color: #ffffff;
+}
+
+.user input{
+    padding: 5px;
+}
+
+.user button{
+    padding: 6px 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+    color: white;
+    margin-top: 100px;
+    max-width: 600px;
+}
+
+.content h2{
+    font-size: 60px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.content p{
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.content button{
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 768px){
+
+    header{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .user{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .user div{
+        width: 100%;
+    }
+
+    .user input{
+        width: 100%;
+    }
+
+    header ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .content{
+        margin-top: 50px;
+        text-align: center;
+    }
+
+    .content h2{
+        font-size: 35px;
+    }
+
+    .content button{
+        width: 100%;
+    }
+}
